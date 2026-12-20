@@ -1,7 +1,7 @@
 import { defineConfig, type Options } from "tsup";
 import { readFile } from "node:fs/promises";
 
-// The current browsers supported by Storybook v10
+// The current browsers supported by Storybook
 const BROWSER_TARGET: Options["target"] = [
   "chrome100",
   "safari15",
