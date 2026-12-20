@@ -1,3 +1,15 @@
+# v0.8.0 (Sun Dec 20 2026)
+
+#### 🚀 Enhancement
+
+- Add Storybook 11 support [#24](https://github.com/utarwyn/storybook-branch-switcher/pull/24) ([@utarwyn](https://github.com/utarwyn))
+
+#### Authors: 1
+
+- Maxime Malgorn ([@utarwyn](https://github.com/utarwyn))
+
+---
+
 # v0.7.0 (Sun Oct 18 2026)
 
 #### 🚀 Enhancement
